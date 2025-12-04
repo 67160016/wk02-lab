@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Meta tags สำหรับ SEO -->
+    <meta
+      name="description"
+      content="My portfolio webpage created with HTML5 elements"
+    />
+    <meta name="keywords" content="portfolio, HTML5, projects, skills" />
+
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <a href="#ข้อมูล">ข้อมูล</a> | <a href="#ผลงาน">ผลงาน</a> |
+        <a href="#ติดต่อ">ติดต่อ</a>
+      </nav>
+    </header>
+
+    <!-- Main Contentss -->
+    <main>
+      <!-- 1. About Section -->
+      <section id="ข้อมูล">
+        <h2>ข้อมูลเกี่ยวกับฉัน</h2>
+
+        <!-- picture สำหรับ responsive image -->
+        <picture>
+          <source srcset="profile.jpg" media="(min-width: 800px)" />
+          <source srcset="profile.jpg" media="(min-width: 500px)" />
+          <img src="profile.jpg" alt="My profile picture" width="200" />
+        </picture>
+
+        <p>สวัสดีครับ ผมเป็นนักศึกษาด้านเทคโนโลยีสารสนเทศ และนี่คือผลงานเล็กๆ</p>
+        <p>ของผม มีประสงการณ์มาก แต่เรียนไม่ค่อยรู้เรื่อง เข้าเรียนบ้างแต่ไม่ทราบอะไรเลย คิดถึงคนเก่า</p>
+      </section>
+
+      <!-- 2. Portfolio Section -->
+      <section id="ผลงาน">
+        <h2>ผลงาน</h2>
+
+        <!-- ใช้ figure + figcaption ตามใบงาน -->
+    <figure style="display:inline-block; margin-right: 20px; text-align:center;">
+        <img src="project1.jpg" alt="Project 1" width="100">
+        <figcaption> ตัวอย่างผลงานที่ 1</figcaption>
+    </figure>
+
+    <figure style="display:inline-block; margin-right: 20px; text-align:center;">
+        <img src="project2.jpg" alt="Project 2" width="100">
+        <figcaption> ตัวอย่างผลงานที่ 2</figcaption>
+    </figure>
+    
+    <figure style="display:inline-block; margin-right: 20px; text-align:center;">
+        <img src="project3.jpg" alt="Project 3" width="120">
+        <figcaption> ตัวอย่างผลงานที่ 3</figcaption>
+    </figure><br /><br />
+
+      <!-- ตารางแสดง skills -->
+      <section>
+        <h2>My Skills</h2>
+       <picture>
+          <img src="java.png" alt="hight" width="50" />
+          <img src="js.jpg" alt="medime" width="50" />
+          <img src="HTML.jpg" alt="medime" width="50" />
+          <img src="css.jpg" alt="medime" width="50" />
+        </picture>
+        
+        </table>
+      </section>
+
+      <!-- 3. Contact Section -->
+      <section id="ติดต่อ">
+        <h2>ช่องทางติดต่อ</h2>
+
+        <form>
+          <label>ชื่อ:</label>
+          <input type="text" required /><br /><br />
+
+          <label>อีเมล:</label>
+          <input type="email" required /><br /><br />
+
+          <label>ข้อความ:</label><br />
+          <textarea rows="4" cols="40"></textarea><br /><br />
+
+          <button type="submit">ส่งข้อความ</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 My Portfolio</p>
+    </footer>
+  </body>
+</html>

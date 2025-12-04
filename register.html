@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ฟอร์มลงทะเบียน</title>
+    <style>
+      fieldset {
+        width: 600px;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="/register" method="POST">
+      <fieldset>
+        <legend>ข้อมูลส่วนตัว</legend>
+
+        <label for="firstname">ชื่อจริง:</label>
+        <input type="text" id="firstname" name="firstname" required />
+        &nbsp;
+        <label for="lastname">นามสกุล:</label>
+        <input type="text" id="lastname" name="lastname" required />
+        <br /><br />
+
+        <label for="email">อีเมล:</label>
+        <input type="email" id="email" name="email" required />
+        &nbsp;
+        <label for="birthdate">วันเกิด:</label>
+        <input type="date" id="birthdate" name="birthdate" required />
+        <br /><br />
+
+        <fieldset>
+          <legend>เพศ:</legend>
+          <label
+            ><input
+              type="radio"
+              name="gender"
+              value="male"
+              required
+            />ชาย </label
+          >&nbsp;
+          <label><input type="radio" name="gender" value="female" />หญิง </label
+          >&nbsp;
+          <label
+            ><input type="radio" name="gender" value="other" />อื่นๆ
+          </label>
+        </fieldset>
+        <br />
+
+        <label for="country">ประเทศ:</label>
+        <select id="country" name="country" required>
+          <option value="">-- เลือกประเทศ --</option>
+          <option value="th">ไทย</option>
+          <option value="us">สหรัฐอเมริกา</option>
+          <option value="jp">ญี่ปุ่น</option>
+          <option value="other">อื่นๆ</option>
+        </select>
+        <br /><br />
+
+        <label for="message">ข้อมูลเพิ่มเติม:</label><br />
+        <textarea id="message" name="message" rows="5" cols="60"></textarea>
+        <br /><br />
+
+        <label
+          ><input type="checkbox" name="agree" required />
+          ฉันยอมรับเงื่อนไขการใช้งาน</label
+        >
+        <br /><br />
+      </fieldset>
+      <button type="submit">ส่งข้อมูล</button>
+      <button type="reset">ยกเลิก</button>
+    </form>
+  </body>
+</html>
